@@ -1,0 +1,196 @@
+country,capital,lat,lon,iso,continent,source
+Afghanistan,Kabul,34.518636,69.181314,AF,Asia,Natural Earth 10m
+Albania,Tirana,41.327541,19.818883,AL,Europe,Natural Earth 10m
+Algeria,Algiers,36.765011,3.048607,DZ,Africa,Natural Earth 10m
+Andorra,Andorra la Vella,42.500001,1.516486,AD,Europe,Natural Earth 10m
+Angola,Luanda,-8.83634,13.232481,AO,Africa,Natural Earth 10m
+Antigua and Barbuda,Saint John's,17.118037,-61.850034,AG,Americas,Natural Earth 10m
+Argentina,Buenos Aires,-34.600556,-58.399477,AR,Americas,Natural Earth 10m
+Armenia,Yerevan,40.183097,44.511606,AM,Asia,Natural Earth 10m
+Australia,Canberra,-35.283029,149.129026,AU,Oceania,Natural Earth 10m
+Austria,Vienna,48.201961,16.364693,AT,Europe,Natural Earth 10m
+Azerbaijan,Baku,40.397218,49.860271,AZ,Asia,Natural Earth 10m
+Bahamas,Nassau,25.08339,-77.350044,BS,Americas,Natural Earth 10m
+Bahrain,Manama,26.236136,50.583052,BH,Asia,Natural Earth 10m
+Bangladesh,Dhaka,23.725006,90.406634,BD,Asia,Natural Earth 10m
+Barbados,Bridgetown,13.102003,-59.616527,BB,Americas,Natural Earth 10m
+Belarus,Minsk,53.901923,27.564681,BY,Europe,Natural Earth 10m
+Belgium,Brussels,50.835263,4.331371,BE,Europe,Natural Earth 10m
+Belize,Belmopan,17.252034,-88.767073,BZ,Americas,Natural Earth 10m
+Benin,Porto-Novo,6.483311,2.616626,BJ,Africa,Natural Earth 10m
+Bhutan,Thimphu,27.472986,89.639014,BT,Asia,Natural Earth 10m
+Bolivia,Sucre,-19.040971,-65.259516,BO,Americas,Natural Earth 10m
+Bosnia and Herzegovina,Sarajevo,43.850022,18.383002,BA,Europe,Natural Earth 10m
+Botswana,Gaborone,-24.646314,25.911948,BW,Africa,Natural Earth 10m
+Brazil,Brasília,-15.781394,-47.917998,BR,Americas,Natural Earth 10m
+Brunei,Bandar Seri Begawan,4.883331,114.933284,BN,Asia,Natural Earth 10m
+Bulgaria,Sofia,42.685295,23.314708,BG,Europe,Natural Earth 10m
+Burkina Faso,Ouagadougou,12.372262,-1.52667,BF,Africa,Natural Earth 10m
+Burundi,Gitega,-3.426007,29.843594,BI,Africa,Natural Earth 10m
+Cambodia,Phnom Penh,11.551976,104.914689,KH,Asia,Natural Earth 10m
+Cameroon,Yaoundé,3.868647,11.514705,CM,Africa,Natural Earth 10m
+Canada,Ottawa,45.418643,-75.701961,CA,Americas,Natural Earth 10m
+Cape Verde,Praia,14.916698,-23.516689,CV,Africa,Natural Earth 10m
+Central African Republic,Bangui,4.366644,18.558288,CF,Africa,Natural Earth 10m
+Chad,N'Djamena,12.115042,15.047203,TD,Africa,Natural Earth 10m
+Chile,Santiago,-33.448068,-70.668987,CL,Americas,Natural Earth 10m
+China,Beijing,39.930838,116.38634,CN,Asia,Natural Earth 10m
+Colombia,Bogotá,4.598369,-74.08529,CO,Americas,Natural Earth 10m
+Comoros,Moroni,-11.704158,43.240244,KM,Africa,Natural Earth 10m
+Congo,Brazzaville,-4.25724,15.282744,CG,Africa,Natural Earth 10m
+Costa Rica,San José,9.936958,-84.085997,CR,Americas,Natural Earth 10m
+Croatia,Zagreb,45.800007,15.999995,HR,Europe,Natural Earth 10m
+Cuba,Havana,23.133905,-82.366128,CU,Americas,Natural Earth 10m
+Cyprus,Nicosia,35.166677,33.366635,CY,Europe,Natural Earth 10m
+Czechia,Prague,50.085283,14.464034,CZ,Europe,Natural Earth 10m
+DR Congo,Kinshasa,-4.327778,15.313026,CD,Africa,Natural Earth 10m
+Denmark,Copenhagen,55.68051,12.56154,DK,Europe,Natural Earth 10m
+Djibouti,Djibouti,11.595015,43.148002,DJ,Africa,Natural Earth 10m
+Dominica,Roseau,15.301016,-61.387013,DM,Americas,Natural Earth 10m
+Dominican Republic,Santo Domingo,18.472019,-69.902031,DO,Americas,Natural Earth 10m
+Ecuador,Quito,-0.213042,-78.501997,EC,Americas,Natural Earth 10m
+Egypt,Cairo,30.051906,31.248022,EG,Africa,Natural Earth 10m
+El Salvador,San Salvador,13.711948,-89.204987,SV,Americas,Natural Earth 10m
+Equatorial Guinea,Malabo,3.750015,8.783278,GQ,Africa,Natural Earth 10m
+Eritrea,Asmara,15.333339,38.933324,ER,Africa,Natural Earth 10m
+Estonia,Tallinn,59.433877,24.728041,EE,Europe,Natural Earth 10m
+Eswatini,Lobamba,-26.466668,31.199997,SZ,Africa,Natural Earth 10m
+Ethiopia,Addis Ababa,9.035256,38.698059,ET,Africa,Natural Earth 10m
+Fiji,Suva,-18.133016,178.441707,FJ,Oceania,Natural Earth 10m
+Finland,Helsinki,60.177509,24.932181,FI,Europe,Natural Earth 10m
+France,Paris,48.868639,2.33139,FR,Europe,Natural Earth 10m
+Gabon,Libreville,0.385389,9.457965,GA,Africa,Natural Earth 10m
+Gambia,Banjul,13.453877,-16.591702,GM,Africa,Natural Earth 10m
+Georgia,Tbilisi,41.726956,44.78885,GE,Asia,Natural Earth 10m
+Germany,Berlin,52.523765,13.399603,DE,Europe,Natural Earth 10m
+Ghana,Accra,5.551981,-0.218662,GH,Africa,Natural Earth 10m
+Greece,Athens,37.985272,23.731375,GR,Europe,Natural Earth 10m
+Grenada,St. George's,12.052633,-61.741643,GD,Americas,Natural Earth 10m
+Guatemala,Guatemala City,14.623081,-90.528911,GT,Americas,Natural Earth 10m
+Guinea,Conakry,9.533469,-13.682181,GN,Africa,Natural Earth 10m
+Guinea-Bissau,Bissau,11.865024,-15.598361,GW,Africa,Natural Earth 10m
+Guyana,Georgetown,6.801974,-58.167029,GY,Americas,Natural Earth 10m
+Haiti,Port-au-Prince,18.542971,-72.33798,HT,Americas,Natural Earth 10m
+Honduras,Tegucigalpa,14.103991,-87.219475,HN,Americas,Natural Earth 10m
+Hungary,Budapest,47.501952,19.081375,HU,Europe,Natural Earth 10m
+Iceland,Reykjavik,64.150024,-21.950015,IS,Europe,Natural Earth 10m
+India,New Delhi,28.600023,77.19998,IN,Asia,Natural Earth 10m
+Indonesia,Jakarta,-6.172472,106.827492,ID,Asia,Natural Earth 10m
+Iran,Tehran,35.673889,51.422398,IR,Asia,Natural Earth 10m
+Iraq,Baghdad,33.340594,44.391923,IQ,Asia,Natural Earth 10m
+Ireland,Dublin,53.335007,-6.250852,IE,Europe,Natural Earth 10m
+Israel,Jerusalem,31.778408,35.206626,IL,Asia,Natural Earth 10m
+Italy,Rome,41.897902,12.481313,IT,Europe,Natural Earth 10m
+Ivory Coast,Yamoussoukro,6.818381,-5.275503,CI,Africa,Natural Earth 10m
+Jamaica,Kingston,17.977077,-76.767434,JM,Americas,Natural Earth 10m
+Japan,Tokyo,35.686963,139.749462,JP,Asia,Natural Earth 10m
+Jordan,Amman,31.951971,35.931354,JO,Asia,Natural Earth 10m
+Kazakhstan,Astana,51.181125,71.427774,KZ,Asia,Natural Earth 10m
+Kenya,Nairobi,-1.281401,36.814711,KE,Africa,Natural Earth 10m
+Kiribati,South Tarawa,1.338188,173.017571,KI,Oceania,Natural Earth 10m
+Kuwait,Kuwait City,29.371664,47.976355,KW,Asia,Natural Earth 10m
+Kyrgyzstan,Bishkek,42.875025,74.583258,KG,Asia,Natural Earth 10m
+Laos,Vientiane,17.966693,102.59998,LA,Asia,Natural Earth 10m
+Latvia,Riga,56.950024,24.099965,LV,Europe,Natural Earth 10m
+Lebanon,Beirut,33.873921,35.507762,LB,Asia,Natural Earth 10m
+Lesotho,Maseru,-29.316674,27.483273,LS,Africa,Natural Earth 10m
+Liberia,Monrovia,6.314582,-10.79966,LR,Africa,Natural Earth 10m
+Libya,Tripoli,32.8925,13.180012,LY,Africa,Natural Earth 10m
+Liechtenstein,Vaduz,47.133724,9.51667,LI,Europe,Natural Earth 10m
+Lithuania,Vilnius,54.683366,25.316635,LT,Europe,Natural Earth 10m
+Luxembourg,Luxembourg,49.61166,6.130003,LU,Europe,Natural Earth 10m
+Madagascar,Antananarivo,-18.914692,47.514678,MG,Africa,Natural Earth 10m
+Malawi,Lilongwe,-13.983295,33.783302,MW,Africa,Natural Earth 10m
+Malaysia,Kuala Lumpur,3.168612,101.698037,MY,Asia,Natural Earth 10m
+Maldives,Malé,4.166708,73.499948,MV,Asia,Natural Earth 10m
+Mali,Bamako,12.651961,-8.001985,ML,Africa,Natural Earth 10m
+Malta,Valletta,35.899733,14.514711,MT,Europe,Natural Earth 10m
+Marshall Islands,Majuro,7.103004,171.38,MH,Oceania,Natural Earth 10m
+Mauritania,Nouakchott,18.086427,-15.97534,MR,Africa,Natural Earth 10m
+Mauritius,Port Louis,-20.166639,57.499994,MU,Africa,Natural Earth 10m
+Mexico,Mexico City,19.444388,-99.132934,MX,Americas,Natural Earth 10m
+Micronesia,Palikir,6.916644,158.149974,FM,Oceania,Natural Earth 10m
+Moldova,Chișinău,47.005024,28.857711,MD,Europe,Natural Earth 10m
+Monaco,Monaco,43.739646,7.406913,MC,Europe,Natural Earth 10m
+Mongolia,Ulan Bator,47.918619,106.91467,MN,Asia,Natural Earth 10m
+Montenegro,Podgorica,42.465973,19.266307,ME,Europe,Natural Earth 10m
+Morocco,Rabat,34.025307,-6.836408,MA,Africa,Natural Earth 10m
+Mozambique,Maputo,-25.953332,32.587217,MZ,Africa,Natural Earth 10m
+Myanmar,Naypyidaw,19.768503,96.116673,MM,Asia,Natural Earth 10m
+Namibia,Windhoek,-22.570006,17.083546,NA,Africa,Natural Earth 10m
+Nauru,Yaren,-0.55085,166.9252,NR,Oceania,GeoNames
+Nepal,Kathmandu,27.718638,85.314696,NP,Asia,Natural Earth 10m
+Netherlands,Amsterdam,52.351915,4.914694,NL,Europe,Natural Earth 10m
+New Zealand,Wellington,-41.299988,174.783266,NZ,Oceania,Natural Earth 10m
+Nicaragua,Managua,12.154962,-86.270438,NI,Americas,Natural Earth 10m
+Niger,Niamey,13.518652,2.11471,NE,Africa,Natural Earth 10m
+Nigeria,Abuja,9.085279,7.531382,NG,Africa,Natural Earth 10m
+North Korea,Pyongyang,39.021385,125.752745,KP,Asia,Natural Earth 10m
+North Macedonia,Skopje,42.000006,21.433462,MK,Europe,Natural Earth 10m
+Norway,Oslo,59.918636,10.748033,NO,Europe,Natural Earth 10m
+Oman,Muscat,23.613325,58.593312,OM,Asia,Natural Earth 10m
+Pakistan,Islamabad,33.701942,73.164689,PK,Asia,Natural Earth 10m
+Palau,Ngerulmud,7.487396,134.626549,PW,Oceania,Natural Earth 10m
+Palestine,Ramallah,31.902945,35.206209,PS,Asia,Natural Earth 10m
+Panama,Panama City,8.969963,-79.534983,PA,Americas,Natural Earth 10m
+Papua New Guinea,Port Moresby,-9.464708,147.192504,PG,Oceania,Natural Earth 10m
+Paraguay,Asunción,-25.294457,-57.643451,PY,Americas,Natural Earth 10m
+Peru,Lima,-12.046067,-77.052008,PE,Americas,Natural Earth 10m
+Philippines,Manila,14.606105,120.980271,PH,Asia,Natural Earth 10m
+Poland,Warsaw,52.251947,20.998054,PL,Europe,Natural Earth 10m
+Portugal,Lisbon,38.724669,-9.146812,PT,Europe,Natural Earth 10m
+Qatar,Doha,25.286556,51.532968,QA,Asia,Natural Earth 10m
+Romania,Bucharest,44.435318,26.098001,RO,Europe,Natural Earth 10m
+Russia,Moscow,55.75411,37.613577,RU,Europe,Natural Earth 10m
+Rwanda,Kigali,-1.951644,30.058586,RW,Africa,Natural Earth 10m
+Saint Kitts and Nevis,Basseterre,17.302031,-62.717009,KN,Americas,Natural Earth 10m
+Saint Lucia,Castries,14.001974,-61.000008,LC,Americas,Natural Earth 10m
+Saint Vincent and the Grenadines,Kingstown,13.148279,-61.212062,VC,Americas,Natural Earth 10m
+Samoa,Apia,-13.841545,-171.738642,WS,Oceania,Natural Earth 10m
+San Marino,City of San Marino,43.936096,12.44177,SM,Europe,Natural Earth 10m
+Saudi Arabia,Riyadh,24.642779,46.770796,SA,Asia,Natural Earth 10m
+Senegal,Dakar,14.717778,-17.475076,SN,Africa,Natural Earth 10m
+Serbia,Belgrade,44.820591,20.466045,RS,Europe,Natural Earth 10m
+Seychelles,Victoria,-4.616632,55.44999,SC,Africa,Natural Earth 10m
+Sierra Leone,Freetown,8.471957,-13.236162,SL,Africa,Natural Earth 10m
+Singapore,Singapore,1.294979,103.853875,SG,Asia,Natural Earth 10m
+Slovakia,Bratislava,48.150018,17.116981,SK,Europe,Natural Earth 10m
+Slovenia,Ljubljana,46.055288,14.514969,SI,Europe,Natural Earth 10m
+Solomon Islands,Honiara,-9.437994,159.949766,SB,Oceania,Natural Earth 10m
+Somalia,Mogadishu,2.068627,45.364732,SO,Africa,Natural Earth 10m
+South Africa,Pretoria,-25.704975,28.227483,ZA,Africa,Natural Earth 10m
+South Korea,Seoul,37.568295,126.997785,KR,Asia,Natural Earth 10m
+South Sudan,Juba,4.829975,31.580026,SS,Africa,Natural Earth 10m
+Spain,Madrid,40.401972,-3.685298,ES,Europe,Natural Earth 10m
+Sri Lanka,Colombo,6.931966,79.857751,LK,Asia,Natural Earth 10m
+Sudan,Khartoum,15.590024,32.532233,SD,Africa,Natural Earth 10m
+Suriname,Paramaribo,5.83503,-55.167031,SR,Americas,Natural Earth 10m
+Sweden,Stockholm,59.352706,18.095389,SE,Europe,Natural Earth 10m
+Switzerland,Bern,46.916683,7.466976,CH,Europe,Natural Earth 10m
+Syria,Damascus,33.50198,36.29805,SY,Asia,Natural Earth 10m
+São Tomé and Príncipe,São Tomé,0.333402,6.733325,ST,Africa,Natural Earth 10m
+Tajikistan,Dushanbe,38.560035,68.773879,TJ,Asia,Natural Earth 10m
+Tanzania,Dodoma,-6.183306,35.750004,TZ,Africa,Natural Earth 10m
+Thailand,Bangkok,13.751945,100.514699,TH,Asia,Natural Earth 10m
+Timor-Leste,Dili,-8.559388,125.579456,TL,Asia,Natural Earth 10m
+Togo,Lomé,6.133883,1.220811,TG,Africa,Natural Earth 10m
+Tonga,Nuku'alofa,-21.138512,-175.220565,TO,Oceania,Natural Earth 10m
+Trinidad and Tobago,Port of Spain,10.651997,-61.517031,TT,Americas,Natural Earth 10m
+Tunisia,Tunis,36.802778,10.179678,TN,Africa,Natural Earth 10m
+Turkmenistan,Ashgabat,37.949995,58.383299,TM,Asia,Natural Earth 10m
+Tuvalu,Funafuti,-8.516652,179.216647,TV,Oceania,Natural Earth 10m
+Türkiye,Ankara,39.929184,32.862446,TR,Asia,Natural Earth 10m
+Uganda,Kampala,0.318605,32.581378,UG,Africa,Natural Earth 10m
+Ukraine,Kyiv,50.435313,30.514682,UA,Europe,Natural Earth 10m
+United Arab Emirates,Abu Dhabi,24.466684,54.366593,AE,Asia,Natural Earth 10m
+United Kingdom,London,51.501941,-0.118668,GB,Europe,Natural Earth 10m
+United States,Washington D.C.,38.901495,-77.011364,US,Americas,Natural Earth 10m
+Uruguay,Montevideo,-34.856096,-56.172998,UY,Americas,Natural Earth 10m
+Uzbekistan,Tashkent,41.313648,69.292987,UZ,Asia,Natural Earth 10m
+Vanuatu,Port Vila,-17.73335,168.316641,VU,Oceania,Natural Earth 10m
+Vatican City,Vatican City,41.903282,12.453387,VA,Europe,Natural Earth 10m
+Venezuela,Caracas,10.502944,-66.918983,VE,Americas,Natural Earth 10m
+Vietnam,Hanoi,21.035273,105.848068,VN,Asia,Natural Earth 10m
+Yemen,Sana'a,15.356679,44.204648,YE,Asia,Natural Earth 10m
+Zambia,Lusaka,-15.414698,28.281382,ZM,Africa,Natural Earth 10m
+Zimbabwe,Harare,-17.815844,31.042764,ZW,Africa,Natural Earth 10m
