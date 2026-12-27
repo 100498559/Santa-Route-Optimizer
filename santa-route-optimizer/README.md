@@ -93,3 +93,18 @@ OR-Tools repeated exactly here, which is not guaranteed elsewhere.
 No country or capital text labels on the map (names appear on hover). No regional speeds. No Tailwind,
 Framer Motion or Lucide. Each run starts a new process, adding startup delay. Frontend unit tests cover
 filtering and lessons only. No authentication or rate limits: run it locally.
+
+## Web deployment (Render)
+
+The hosted version is two Render services described in `santa-route-optimizer/render.yaml` (set this as the Blueprint Path in Render):
+a static site (React build) that calls a Python 3.12 web service (FastAPI) over HTTPS.
+A public demo link will be added here once it is deployed.
+
+| Service | Variable | Value |
+|---|---|---|
+| `santa-route-api` | `ALLOWED_ORIGINS` | the static site's URL, no trailing slash |
+| `santa-route-web` | `VITE_API_BASE_URL` | the API's URL (read at build time) |
+
+Limits of the hosted demo: one calculation at a time, runs stop after 10 minutes, and free hosting
+sleeps when idle, so the first visit can be slow. Time-limited algorithms find longer routes on a slow
+server than on a desktop computer. The Windows launcher and local use are unaffected.

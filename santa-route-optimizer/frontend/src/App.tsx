@@ -2,6 +2,8 @@ import {useEffect,useMemo,useRef,useState} from 'react'
 import {LineChart,Line,BarChart,Bar,XAxis,YAxis,Tooltip,Legend,ResponsiveContainer} from 'recharts'
 import MapView,{City} from './MapView'
 import Learn from './Learn'
+import {API} from './api'
+const WAKING='Waking the server. On free hosting this can take about a minute.'
 const NAMES:Record<string,string>={ortools:'OR-Tools guided search',nearest:'Nearest neighbor','2opt':'Nearest + 2-opt',annealing:'Simulated annealing',genetic:'Genetic algorithm'}
 const n=(x:number)=>Math.round(x).toLocaleString()
 const chart=(el:React.ReactElement)=><ResponsiveContainer width="100%" height={240}>{el}</ResponsiveContainer>
@@ -12,9 +14,16 @@ export default function App(){
   const [base,setBase]=useState(0),[hist,setHist]=useState<{iteration:number;current:number;best:number}[]>([])
   const [result,setResult]=useState<any>(),[status,setStatus]=useState('Ready'),[rows,setRows]=useState<any[]>([]),[mode,setMode]=useState('time')
   const [q,setQ]=useState(''),[sel,setSel]=useState<City>(),es=useRef<EventSource>()
-  useEffect(()=>{fetch('/api/cities').then(r=>r.json()).then(c=>{setAll(c);setNodes(c)}).catch(()=>setStatus('Backend unreachable'))},[])
-  const stop=(s='Stopped')=>{es.current?.close();setStatus(s)}
-  const listen=(url:string,on:(m:any)=>void)=>{es.current?.close();const e=es.current=new EventSource(url);setStatus('Running');e.onmessage=x=>on(JSON.parse(x.data));e.onerror=()=>stop('Run failed')}
+  const [notice,setNotice]=useState('')
+  useEffect(()=>{let live=true;const slow=setTimeout(()=>setNotice(WAKING),2500)
+    ;(async()=>{for(let i=0;i<30&&live;i++){try{const r=await fetch(API+'/api/cities');if(!r.ok)throw 0;const c=await r.json()
+        if(live){clearTimeout(slow);setNotice('');setAll(c);setNodes(c)}return}
+      catch{if(live)setNotice(WAKING);await new Promise(done=>setTimeout(done,4000))}}
+      if(live){setNotice('The server is unreachable. Reload the page to try again.')}})()
+    return()=>{live=false;clearTimeout(slow)}},[])
+  const wait=useRef<number>()
+  const stop=(s='Stopped')=>{clearTimeout(wait.current);setNotice('');es.current?.close();setStatus(s)}
+  const listen=(url:string,on:(m:any)=>void)=>{es.current?.close();const e=es.current=new EventSource(API+url);clearTimeout(wait.current);wait.current=window.setTimeout(()=>setNotice('Waiting for the server…'),4000);setStatus('Running');e.onmessage=x=>{clearTimeout(wait.current);setNotice('');on(JSON.parse(x.data))};e.onerror=()=>stop('Run failed')}
   const run=()=>{setResult(undefined);setHist([]);setTour([]);let best=Infinity
     const qs=new URLSearchParams({algorithm:algo,continents:cont,exclude:off.join(','),...Object.fromEntries(['seed','time_limit','iterations','generations','population'].map(k=>[k,String((p as any)[k])]))})
     listen('/api/solve?'+qs,m=>{
@@ -37,13 +46,14 @@ export default function App(){
   const bestMean=Math.min(...rows.map(r=>r.mean)),data=rows.map(r=>({...r,name:({nearest:'Greedy','2opt':'2-opt',annealing:'Annealing',genetic:'Genetic',ortools:'OR-Tools'} as any)[r.algorithm]}))
   return <main><header><h1>Santa Claus <span>Global Route Optimizer</span></h1>
     <nav>{['Dashboard','Compare','Learn the algorithm'].map(t=><button key={t} onClick={()=>setTab(t)} aria-pressed={tab===t}>{t}</button>)}</nav><div className="actions"><span id="status" role="status">{status}</span><button onClick={()=>status==='Running'&&stop('Cancelled')}>Stop</button><button onClick={reset}>Reset</button></div></header>
+      {notice&&<p className="card" role="alert">{notice}</p>}
     <div className="dash" hidden={tab!=='Dashboard'}>
       <aside className="card side"><h2>Plan the flight</h2>
       <div>
         <label className="field">Algorithm<select id="algo" value={algo} onChange={e=>setAlgo(e.target.value)}>{Object.entries(NAMES).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select>
         </label><label className="field">Objective<select value={objective} onChange={e=>setObjective(e.target.value)}><option value="distance">Minimize distance</option><option value="time">Minimize time</option></select>
         </label><label className="field">Destinations<select id="cont" value={cont} onChange={e=>setCont(e.target.value)}><option value="">Whole world</option>{[...new Set(all.map(c=>c.continent))].sort().map(c=><option key={c}>{c}</option>)}</select>
-        </label><button className="primary" id="run" onClick={run}>Optimize route</button></div>
+        </label><button className="primary" id="run" disabled={!all.length} onClick={run}>Optimize route</button></div>
       <details><summary>Settings</summary><div><h3>Travel estimate</h3>{num('speed','km/h')}{num('stop','Minutes per stop')}<h3>Optimizer</h3>{num('seed','Seed')}{num('time_limit','OR-Tools seconds')}{num('iterations','Annealing iterations')}{num('generations','Generations')}{num('population','Population')}</div></details>
       {objective==='time'&&<p>With one speed and equal stops, the shortest route is also the fastest, so both objectives run the same search.</p>}
       </aside><section className="content">

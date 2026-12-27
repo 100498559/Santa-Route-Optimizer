@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: santa-route-api
+    runtime: python
+    plan: free
+    rootDir: santa-route-optimizer
+    buildCommand: pip install -r requirements.txt -c constraints.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: MAX_JOBS
+        value: "1"
+      - key: JOB_TIMEOUT
+        value: "600"
+      - key: ALLOWED_ORIGINS
+        sync: false
+  - type: web
+    name: santa-route-web
+    runtime: static
+    rootDir: santa-route-optimizer/frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: VITE_API_BASE_URL
+        sync: false

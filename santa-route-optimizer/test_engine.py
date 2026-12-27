@@ -60,3 +60,10 @@ def test_leg_sum_and_bad_input():
     assert sum(last["legs"])==pytest.approx(last["km"])
     assert c.get("/api/solve?exclude=ZZ").status_code==422
     assert c.get("/api/source/x").status_code==404
+
+def test_health_and_capacity(monkeypatch):
+    c=TestClient(main.app)
+    assert c.get("/api/health").json()=={"status":"ok","destinations":195}
+    monkeypatch.setattr(main,"MAX_JOBS",1); monkeypatch.setattr(main,"active",1)
+    assert "busy" in c.get("/api/solve?algorithm=nearest").text
+    assert main.active==1
